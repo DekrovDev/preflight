@@ -1,0 +1,5 @@
+/preflight
+/preflight.exe
+*.exe
+*.test
+*.out
